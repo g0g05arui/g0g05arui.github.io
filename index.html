@@ -1,7 +1,105 @@
-<html>
-    <div style="display: flex;justify-content: center;align-items: center;height: 100%;width: 100%;background-color: aqua;position: absolute;top:0;left:0;">
-        <span style="font-size:-webkit-xxx-large;font-family: Courier;">
-            Mihai.Indreias
-        </span>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mihai Indreias — Software Engineer</title>
+  <meta name="description" content="Mihai Indreias, software engineer and computer science master’s student at EPFL in Lausanne. Experience and research in computer systems.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M5 19 19 5M5 5h14v14" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    </symbol>
+  </svg>
+  <header>
+    <a class="brand" href="#top" aria-label="Mihai Indreias, home">
+      <svg width="48" height="30" viewBox="0 0 48 30" aria-hidden="true">
+        <path d="M0 28V2h6l10 15L26 2h6v26h-6V12l-10 15L6 12v16zm38 0V2h6v26z"/>
+      </svg>
+    </a>
+    <nav>
+      <a href="#experience">Experience</a>
+      <a href="#research">Research</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <div class="hero">
+      <div>
+        <h1>Mihai Indreias</h1>
+        <p>I’m a software engineer based in Lausanne, Switzerland. I’m pursuing a master’s in computer science at EPFL, specializing in computer systems.</p>
+        <div class="links">
+          <a class="button" href="mailto:mihai@indreias.com">Get in touch <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a href="https://github.com/g0g05arui" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.41-1.27.74-1.56-2.58-.29-5.29-1.29-5.29-5.73 0-1.27.45-2.3 1.2-3.11-.12-.3-.52-1.48.12-3.07 0 0 .98-.31 3.19 1.19a11 11 0 0 1 5.82 0c2.21-1.5 3.18-1.19 3.18-1.19.64 1.59.24 2.77.12 3.07.75.81 1.2 1.84 1.2 3.11 0 4.46-2.72 5.43-5.3 5.72.42.36.79 1.07.79 2.16v3.18c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/indreias" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2Zm1.5 8.5v10h3.1v-10Zm1.55-5.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 1 0 0-3.6ZM10 19.5h3.1v-5c0-2.8 3.6-3.1 3.6 0v5h3.1v-5.9c0-4.9-5-5.2-6.7-2.8V9.5H10Z"/></svg>
+          </a>
+        </div>
+      </div>
+      <svg class="dice" viewBox="0 0 540 478" tabindex="0" role="group" aria-label="Interactive die. Drag or use arrow keys to rotate. Double-click, double-tap or press Home to reset.">
+        <title>Drag to rotate · Double-click to reset</title>
+      </svg>
+      <script src="dice.js"></script>
     </div>
+    <section id="experience">
+      <h2>Experience</h2>
+      <div>
+        <details>
+          <summary><span>Susquehanna<small>Software Engineering Intern</small></span><time>2026</time></summary>
+          <p>At SIG in Dublin, I worked closely with the networking and infrastructure teams on exchange connectivity and recovery.</p>
+          <ul>
+            <li>Contributed to a snapshot server that supported recovery for a new exchange.</li>
+            <li>Used Python and TShark to extract TCP traffic data from packet captures and compile daily reports for each site, exchange and network link.</li>
+            <li>Built a tool that checked for TCP retransmissions every five minutes. It flagged affected connections, giving engineers a starting point for investigating whether an issue originated at SIG or at the exchange.</li>
+          </ul>
+        </details>
+        <details>
+          <summary><span>Adobe<small>Software Engineering Intern</small></span><time>2024</time></summary>
+          <p>On the Adobe Experience Manager team in Basel, I worked on tools for enterprise customers managing websites and digital assets.</p>
+          <ul>
+            <li>Built reverse proxies in Java that gave clients a single entry point to several backend services.</li>
+            <li>Created a JSON schema editor and a GitHub app that automated Git tasks, speeding up internal development workflows by 30%.</li>
+          </ul>
+        </details>
+        <details>
+          <summary><span>Soft31<small>Software Engineer · Intern &amp; Part-time</small></span><span class="date">2021–23</span></summary>
+          <p>In Bucharest, I worked on hospital software that staff used to assign rooms, coordinate shifts and track tasks.</p>
+          <ul>
+            <li>Refactored the Angular application and built Django APIs, cutting request processing time by up to 80%.</li>
+            <li>Made scanned documents searchable using optical character recognition and automated reporting with JasperReports, reducing report development time by 40%.</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+    <section id="research">
+      <h2>Research</h2>
+      <div>
+        <details>
+          <summary>High-performance gRPC</summary>
+          <p>I explored how many requests a C++ gRPC server on Linux could handle while keeping latency below 2 milliseconds.</p>
+          <ul>
+            <li>Bypassed gRPC’s standard completion queue by handing TCP connections directly to workers that used <code>epoll</code> to read requests and run their handlers.</li>
+            <li>Raised throughput from 188,000–226,000 to about 550,000 queries per second under the same latency limit. The 99th-percentile latency fell from 215 to 147 microseconds.</li>
+          </ul>
+        </details>
+        <details>
+          <summary>Thermal-aware Linux scheduling</summary>
+          <p>I built a Linux scheduler that uses CPU core temperatures to decide where tasks should run. The goal was to prevent hotspots while keeping workloads running at full speed.</p>
+          <ul>
+            <li>Read temperature data for each core through Linux’s hardware monitoring interface and used it to guide scheduling decisions with eBPF and <code>sched_ext</code>.</li>
+            <li>Reduced hotspots and improved fairness by about 18% on mixed workloads while maintaining performance in tests heavy on computation or communication between processes.</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <h2>Contact</h2>
+    <a href="mailto:mihai@indreias.com">mihai@indreias.com <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+</body>
 </html>
